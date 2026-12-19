@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": darkside14j.aternos.me:52646
+    "port": 52646
     "version": "",
     "try-creative": false
   },
